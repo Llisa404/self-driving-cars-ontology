@@ -1,0 +1,1206 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7">
+    <Prefix name="" IRI="http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal>Целта на този проект е да създаде онтология, насочена към подобряване на обучителните множества за самоуправляващи се автомобили. Използването на онтология в този контекст ще допринесе за по-добра структурираност на информацията, свързана с обучителните данни, и за по-ефективно управление на познанието. Онтологията ще включва систематично представяне на различни аспекти на обучението, включително сензори, сценарии за обучение и методи за оценка на моделите. Проектът има за цел да реши предизвикателствата, свързани с неефективното използване на обучителни данни, като предостави по-ефективен и интелигентен начин за организация и управление на тези данни. Този подход ще допринесе за подобряване на ефективността на обучението на автономни автомобили, като улесни разработката и оптимизацията на модели за самостоятелно управление.</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#AI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdaptiveCruiseControlSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdvancedControlSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AirportShuttleElectricTaxi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutonomousCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutonomousTaxi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BasicControlSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CameraSensorSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ControlSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Data"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeepNeuralNetworkAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EconomyPassengerCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ElectricAutonomousTaxi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ElectricCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EnvironmentalData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EnvironmentalTelemetryData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExecutiveLuxuryCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HighRangeElectricCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HybridAutonomousTaxi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LaneKeepingAssistSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LidarSensorSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LowRangeElectricCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LuxuryPassengerCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MachineLearningAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PassengerCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RealWorldTrainingData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReinforcementLearningAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RuleBasedAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ScenarioBasedSimulatedData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfDrivingCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SemiAutonomousCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SensorSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SimulatedTrainingData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SportsLuxuryCar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TelemetryData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TrainingData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#UrbanElectricTaxi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VehicularTelemetryData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VirtualSimulatedData"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_AISubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_AdvancedControlSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_AutonomousTaxiSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_BasicControlSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_CameraSensorSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_ControlSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_DataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_EconomyPassengerCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_ElectricAutonomousTaxiSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_ElectricCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_EnvironmentalDataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_HighRangeElectricCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_HybridAutonomousTaxiSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_LidarSensorSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_LowRangeElectricCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_LuxuryPassengerCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_MachineLearningAISubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_PassengerCarSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_RealWorldTrainingDataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_RuleBasedAISubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_SensorSystemSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_SimulatedTrainingDataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_TelemetryDataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#-_TrainingDataSubsystemSubsystem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has360DegreeCamera"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAssemblyDate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAutomaker"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasBatteryType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasBrand"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCarComponent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCarModel"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCargoCapacity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasChargingConnectorType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCompnent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasControlSoftwareVersion"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDefibrillator"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDriveType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDriver"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDynamicRoute"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasEmergencyBeacon"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFinalAssemblyDate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFirstAidKit"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFlashingLights"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFrontCamera"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFrontPassenger"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFuelCellType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFunctionalTestingPurpose"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasManufacturer"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasManufacturingDate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMedicalSupplies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasNavigationSoftwareVersion"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasOEM"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasOptimalRoute"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasProductionDate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRearCamera"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRearPassenger"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSafetySoftwareVersion"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasScheduledRoute"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSecurityTestingPurpose"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSiren"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasUsabilityTestingPurpose"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasVehicleCategory"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasVehicleType"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForCargoDelivery"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForFoodDelivery"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForParcelDelivery"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForPerformanceTesting"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForSafetyTesting"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForSoftwareTesting"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#CameraResolution"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#AdaptiveCruiseControlSystem"/>
+        <Class IRI="#AdvancedControlSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AdvancedControlSystem"/>
+        <Class IRI="#ControlSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AirportShuttleElectricTaxi"/>
+        <Class IRI="#ElectricAutonomousTaxi"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutonomousCar"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#Data"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BasicControlSystem"/>
+        <Class IRI="#ControlSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CameraSensorSystem"/>
+        <Class IRI="#SensorSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeepNeuralNetworkAI"/>
+        <Class IRI="#MachineLearningAI"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EconomyPassengerCar"/>
+        <Class IRI="#PassengerCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ElectricAutonomousTaxi"/>
+        <Class IRI="#AutonomousTaxi"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EnvironmentalData"/>
+        <Class IRI="#Data"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EnvironmentalTelemetryData"/>
+        <Class IRI="#TelemetryData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExecutiveLuxuryCar"/>
+        <Class IRI="#LuxuryPassengerCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HighRangeElectricCar"/>
+        <Class IRI="#ElectricCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HybridAutonomousTaxi"/>
+        <Class IRI="#AutonomousTaxi"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LaneKeepingAssistSystem"/>
+        <Class IRI="#AdvancedControlSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LidarSensorSystem"/>
+        <Class IRI="#SensorSystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LowRangeElectricCar"/>
+        <Class IRI="#ElectricCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LuxuryPassengerCar"/>
+        <Class IRI="#PassengerCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MachineLearningAI"/>
+        <Class IRI="#AI"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RealWorldTrainingData"/>
+        <Class IRI="#TrainingData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReinforcementLearningAI"/>
+        <Class IRI="#MachineLearningAI"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RuleBasedAI"/>
+        <Class IRI="#AI"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ScenarioBasedSimulatedData"/>
+        <Class IRI="#SimulatedTrainingData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SemiAutonomousCar"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SimulatedTrainingData"/>
+        <Class IRI="#TrainingData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SportsLuxuryCar"/>
+        <Class IRI="#LuxuryPassengerCar"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TelemetryData"/>
+        <Class IRI="#Data"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#UrbanElectricTaxi"/>
+        <Class IRI="#ElectricAutonomousTaxi"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VehicularTelemetryData"/>
+        <Class IRI="#TelemetryData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VirtualSimulatedData"/>
+        <Class IRI="#SimulatedTrainingData"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_AISubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_AdvancedControlSystemSubsystemSubsystem"/>
+        <Class IRI="#-_ControlSystemSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_AutonomousTaxiSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_BasicControlSystemSubsystemSubsystem"/>
+        <Class IRI="#-_ControlSystemSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_CameraSensorSystemSubsystemSubsystem"/>
+        <Class IRI="#-_SensorSystemSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_ControlSystemSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_DataSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_EconomyPassengerCarSubsystemSubsystem"/>
+        <Class IRI="#-_PassengerCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_ElectricAutonomousTaxiSubsystemSubsystem"/>
+        <Class IRI="#-_AutonomousTaxiSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_ElectricCarSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_EnvironmentalDataSubsystemSubsystem"/>
+        <Class IRI="#-_DataSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_HighRangeElectricCarSubsystemSubsystem"/>
+        <Class IRI="#-_ElectricCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_HybridAutonomousTaxiSubsystemSubsystem"/>
+        <Class IRI="#-_AutonomousTaxiSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_LidarSensorSystemSubsystemSubsystem"/>
+        <Class IRI="#-_SensorSystemSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_LowRangeElectricCarSubsystemSubsystem"/>
+        <Class IRI="#-_ElectricCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_LuxuryPassengerCarSubsystemSubsystem"/>
+        <Class IRI="#-_PassengerCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_MachineLearningAISubsystemSubsystem"/>
+        <Class IRI="#-_AISubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_PassengerCarSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_RealWorldTrainingDataSubsystemSubsystem"/>
+        <Class IRI="#-_TrainingDataSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_RuleBasedAISubsystemSubsystem"/>
+        <Class IRI="#-_AISubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_SensorSystemSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_SimulatedTrainingDataSubsystemSubsystem"/>
+        <Class IRI="#-_TrainingDataSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_TelemetryDataSubsystemSubsystem"/>
+        <Class IRI="#-_DataSubsystemSubsystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#-_TrainingDataSubsystemSubsystem"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AI"/>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#ElectricCar"/>
+        <Class IRI="#PassengerCar"/>
+        <Class IRI="#TrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AdaptiveCruiseControlSystem"/>
+        <Class IRI="#LaneKeepingAssistSystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AdvancedControlSystem"/>
+        <Class IRI="#BasicControlSystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AirportShuttleElectricTaxi"/>
+        <Class IRI="#UrbanElectricTaxi"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousCar"/>
+        <Class IRI="#SelfDrivingCarSubsystemSubsystem"/>
+        <Class IRI="#SemiAutonomousCar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousCar"/>
+        <Class IRI="#SemiAutonomousCar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#ControlSystem"/>
+        <Class IRI="#ElectricCar"/>
+        <Class IRI="#PassengerCar"/>
+        <Class IRI="#TrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#Data"/>
+        <Class IRI="#ElectricCar"/>
+        <Class IRI="#PassengerCar"/>
+        <Class IRI="#TrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#ElectricCar"/>
+        <Class IRI="#PassengerCar"/>
+        <Class IRI="#SelfDrivingCar"/>
+        <Class IRI="#TrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AutonomousTaxi"/>
+        <Class IRI="#ElectricCar"/>
+        <Class IRI="#PassengerCar"/>
+        <Class IRI="#SensorSystem"/>
+        <Class IRI="#TrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CameraSensorSystem"/>
+        <Class IRI="#LidarSensorSystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DeepNeuralNetworkAI"/>
+        <Class IRI="#ReinforcementLearningAI"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#EconomyPassengerCar"/>
+        <Class IRI="#LuxuryPassengerCar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ElectricAutonomousTaxi"/>
+        <Class IRI="#HybridAutonomousTaxi"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#EnvironmentalData"/>
+        <Class IRI="#TelemetryData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#EnvironmentalTelemetryData"/>
+        <Class IRI="#VehicularTelemetryData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ExecutiveLuxuryCar"/>
+        <Class IRI="#SportsLuxuryCar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#HighRangeElectricCar"/>
+        <Class IRI="#LowRangeElectricCar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#MachineLearningAI"/>
+        <Class IRI="#RuleBasedAI"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#RealWorldTrainingData"/>
+        <Class IRI="#SimulatedTrainingData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ScenarioBasedSimulatedData"/>
+        <Class IRI="#VirtualSimulatedData"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_AISubsystemSubsystem"/>
+        <Class IRI="#-_AutonomousTaxiSubsystemSubsystem"/>
+        <Class IRI="#-_ControlSystemSubsystemSubsystem"/>
+        <Class IRI="#-_DataSubsystemSubsystem"/>
+        <Class IRI="#-_ElectricCarSubsystemSubsystem"/>
+        <Class IRI="#-_PassengerCarSubsystemSubsystem"/>
+        <Class IRI="#-_SensorSystemSubsystemSubsystem"/>
+        <Class IRI="#-_TrainingDataSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_AdvancedControlSystemSubsystemSubsystem"/>
+        <Class IRI="#-_BasicControlSystemSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_CameraSensorSystemSubsystemSubsystem"/>
+        <Class IRI="#-_LidarSensorSystemSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_EconomyPassengerCarSubsystemSubsystem"/>
+        <Class IRI="#-_LuxuryPassengerCarSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_ElectricAutonomousTaxiSubsystemSubsystem"/>
+        <Class IRI="#-_HybridAutonomousTaxiSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_EnvironmentalDataSubsystemSubsystem"/>
+        <Class IRI="#-_TelemetryDataSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_HighRangeElectricCarSubsystemSubsystem"/>
+        <Class IRI="#-_LowRangeElectricCarSubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_MachineLearningAISubsystemSubsystem"/>
+        <Class IRI="#-_RuleBasedAISubsystemSubsystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#-_RealWorldTrainingDataSubsystemSubsystem"/>
+        <Class IRI="#-_SimulatedTrainingDataSubsystemSubsystem"/>
+    </DisjointClasses>
+    <EquivalentObjectProperties>
+        <ObjectProperty IRI="#hasCarComponent"/>
+        <ObjectProperty IRI="#hasCompnent"/>
+    </EquivalentObjectProperties>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has360DegreeCamera"/>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasAssemblyDate"/>
+        <ObjectProperty IRI="#hasProductionDate"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasAutomaker"/>
+        <ObjectProperty IRI="#hasManufacturer"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasBatteryType"/>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasBrand"/>
+        <ObjectProperty IRI="#hasManufacturer"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasCarComponent"/>
+        <ObjectProperty IRI="#hasCarComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasCarModel"/>
+        <ObjectProperty IRI="#hasVehicleType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasChargingConnectorType"/>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasControlSoftwareVersion"/>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDefibrillator"/>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDriveType"/>
+        <ObjectProperty IRI="#hasVehicleType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDriver"/>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDynamicRoute"/>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasEmergencyBeacon"/>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFinalAssemblyDate"/>
+        <ObjectProperty IRI="#hasProductionDate"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFirstAidKit"/>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFlashingLights"/>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFrontCamera"/>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFrontPassenger"/>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFuelCellType"/>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasFunctionalTestingPurpose"/>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasManufacturingDate"/>
+        <ObjectProperty IRI="#hasProductionDate"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasMedicalSupplies"/>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasNavigationSoftwareVersion"/>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasOEM"/>
+        <ObjectProperty IRI="#hasManufacturer"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasOptimalRoute"/>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasRearCamera"/>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasRearPassenger"/>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasSafetySoftwareVersion"/>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasScheduledRoute"/>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasSecurityTestingPurpose"/>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasSiren"/>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasUsabilityTestingPurpose"/>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasVehicleCategory"/>
+        <ObjectProperty IRI="#hasVehicleType"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForCargoDelivery"/>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForFoodDelivery"/>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForParcelDelivery"/>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForPerformanceTesting"/>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForSafetyTesting"/>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isUsedForSoftwareTesting"/>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasBatteryType"/>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasDriver"/>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasDynamicRoute"/>
+        <ObjectProperty IRI="#hasScheduledRoute"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasEmergencyBeacon"/>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasBatteryType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasCarComponent"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasCarModel"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasChargingConnectorType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasDefibrillator"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasDriveType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasDriver"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasEmergencyBeacon"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasFirstAidKit"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasFlashingLights"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasFrontPassenger"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasFuelCellType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasManufacturer"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasMedicalSupplies"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasPassenger"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasRearPassenger"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasSiren"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasVehicleType"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForCargoDelivery"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForFoodDelivery"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForParcelDelivery"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForPerformanceTesting"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForSafetyTesting"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForSoftwareTesting"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+    </FunctionalObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#hasCargoCapacity"/>
+    </TransitiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#hasFuelType"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#hasProductionDate"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasCarComponent"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasCargoCapacity"/>
+        <Class IRI="#PassengerCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+        <Class IRI="#AutonomousTaxi"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFuelType"/>
+        <Class IRI="#ElectricCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasManufacturer"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+        <Class IRI="#AutonomousTaxi"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPassenger"/>
+        <Class IRI="#PassengerCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasProductionDate"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasVehicleType"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+        <Class IRI="#SelfDrivingCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+        <Class IRI="#AutonomousCar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasCarComponent"/>
+        <Class IRI="#ControlSystem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasCargoCapacity"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:int"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDeliveryRoute"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasEmergencyLight"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:boolean"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFuelType"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasManufacturer"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMedicalEquipment"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPassenger"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasProductionDate"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:dateTime"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTestingPurpose"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasVehicleType"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isEquippedWithCamera"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:boolean"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isUsedForTesting"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:boolean"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasSoftwareVersion:"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isUsedForDelivery:"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+            <Datatype abbreviatedIRI="xsd:boolean"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#hasBatteryType"/>
+        <ObjectProperty IRI="#hasChargingConnectorType"/>
+        <ObjectProperty IRI="#hasFuelCellType"/>
+    </DisjointObjectProperties>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

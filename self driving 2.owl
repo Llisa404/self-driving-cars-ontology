@@ -1,0 +1,4579 @@
+{
+  "_comment": "Created with OWL2VOWL (version 0.3.7), http://vowl.visualdataweb.org [Additional Information added by WebVOWL Exporter Version: 1.1.7]",
+  "header": {
+    "languages": [
+      "undefined"
+    ],
+    "baseIris": [
+      "http://www.w3.org/2002/07/owl",
+      "http://www.w3.org/2000/01/rdf-schema",
+      "http://www.w3.org/2001/XMLSchema",
+      "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7"
+    ],
+    "prefixList": {
+      "owl": "http://www.w3.org/2002/07/owl#",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "xml": "http://www.w3.org/XML/1998/namespace",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+    },
+    "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+    "comments": {
+      "undefined": "Целта на този проект е да създаде онтология, насочена към подобряване на обучителните множества за самоуправляващи се автомобили. Използването на онтология в този контекст ще допринесе за по-добра структурираност на информацията, свързана с обучителните данни, и за по-ефективно управление на познанието. Онтологията ще включва систематично представяне на различни аспекти на обучението, включително сензори, сценарии за обучение и методи за оценка на моделите. Проектът има за цел да реши предизвикателствата, свързани с неефективното използване на обучителни данни, като предостави по-ефективен и интелигентен начин за организация и управление на тези данни. Този подход ще допринесе за подобряване на ефективността на обучението на автономни автомобили, като улесни разработката и оптимизацията на модели за самостоятелно управление."
+    }
+  },
+  "namespace": [],
+  "settings": {
+    "global": {
+      "zoom": "0.19",
+      "translation": [
+        662.99,
+        220.48
+      ],
+      "paused": false
+    },
+    "gravity": {
+      "classDistance": 200,
+      "datatypeDistance": 120
+    },
+    "filter": {
+      "checkBox": [
+        {
+          "id": "datatypeFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "objectPropertyFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "subclassFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "disjointFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "setoperatorFilterCheckbox",
+          "checked": false
+        }
+      ],
+      "degreeSliderValue": "3"
+    },
+    "modes": {
+      "checkBox": [
+        {
+          "id": "pickandpinModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "nodescalingModuleCheckbox",
+          "checked": true
+        },
+        {
+          "id": "compactnotationModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "colorexternalsModuleCheckbox",
+          "checked": true
+        }
+      ],
+      "colorSwitchState": false
+    }
+  },
+  "class": [
+    {
+      "id": "0",
+      "type": "owl:Class"
+    },
+    {
+      "id": "29",
+      "type": "owl:Class"
+    },
+    {
+      "id": "34",
+      "type": "owl:Class"
+    },
+    {
+      "id": "37",
+      "type": "owl:Class"
+    },
+    {
+      "id": "55",
+      "type": "owl:Class"
+    },
+    {
+      "id": "68",
+      "type": "owl:Class"
+    },
+    {
+      "id": "38",
+      "type": "owl:Class"
+    },
+    {
+      "id": "8",
+      "type": "owl:Class"
+    },
+    {
+      "id": "94",
+      "type": "owl:Class"
+    },
+    {
+      "id": "96",
+      "type": "owl:Class"
+    },
+    {
+      "id": "40",
+      "type": "owl:Class"
+    },
+    {
+      "id": "70",
+      "type": "owl:Class"
+    },
+    {
+      "id": "97",
+      "type": "owl:Class"
+    },
+    {
+      "id": "66",
+      "type": "owl:Class"
+    },
+    {
+      "id": "27",
+      "type": "owl:Class"
+    },
+    {
+      "id": "102",
+      "type": "owl:Class"
+    },
+    {
+      "id": "101",
+      "type": "owl:Class"
+    },
+    {
+      "id": "81",
+      "type": "owl:Class"
+    },
+    {
+      "id": "109",
+      "type": "owl:Class"
+    },
+    {
+      "id": "78",
+      "type": "owl:Class"
+    },
+    {
+      "id": "13",
+      "type": "owl:Class"
+    },
+    {
+      "id": "16",
+      "type": "owl:Class"
+    },
+    {
+      "id": "46",
+      "type": "owl:Class"
+    },
+    {
+      "id": "21",
+      "type": "owl:Class"
+    },
+    {
+      "id": "50",
+      "type": "owl:Class"
+    },
+    {
+      "id": "52",
+      "type": "owl:Class"
+    },
+    {
+      "id": "60",
+      "type": "owl:Class"
+    },
+    {
+      "id": "48",
+      "type": "owl:Class"
+    },
+    {
+      "id": "54",
+      "type": "owl:Class"
+    },
+    {
+      "id": "35",
+      "type": "owl:Class"
+    },
+    {
+      "id": "41",
+      "type": "owl:Class"
+    },
+    {
+      "id": "159",
+      "type": "owl:Class"
+    },
+    {
+      "id": "6",
+      "type": "owl:Class"
+    },
+    {
+      "id": "18",
+      "type": "owl:Class"
+    },
+    {
+      "id": "130",
+      "type": "owl:Class"
+    },
+    {
+      "id": "64",
+      "type": "owl:Class"
+    },
+    {
+      "id": "71",
+      "type": "owl:Class"
+    },
+    {
+      "id": "4",
+      "type": "owl:Class"
+    },
+    {
+      "id": "77",
+      "type": "owl:Class"
+    },
+    {
+      "id": "9",
+      "type": "owl:Class"
+    },
+    {
+      "id": "14",
+      "type": "owl:Class"
+    },
+    {
+      "id": "19",
+      "type": "owl:Class"
+    },
+    {
+      "id": "59",
+      "type": "owl:Class"
+    },
+    {
+      "id": "45",
+      "type": "owl:Class"
+    },
+    {
+      "id": "103",
+      "type": "owl:Class"
+    },
+    {
+      "id": "140",
+      "type": "owl:Class"
+    },
+    {
+      "id": "147",
+      "type": "owl:Class"
+    },
+    {
+      "id": "1",
+      "type": "owl:Class"
+    },
+    {
+      "id": "100",
+      "type": "owl:Class"
+    },
+    {
+      "id": "95",
+      "type": "owl:Class"
+    },
+    {
+      "id": "108",
+      "type": "owl:Class"
+    },
+    {
+      "id": "11",
+      "type": "owl:Class"
+    },
+    {
+      "id": "72",
+      "type": "owl:Class"
+    },
+    {
+      "id": "62",
+      "type": "owl:Class"
+    },
+    {
+      "id": "80",
+      "type": "owl:Class"
+    },
+    {
+      "id": "3",
+      "type": "owl:Class"
+    },
+    {
+      "id": "92",
+      "type": "owl:Class"
+    },
+    {
+      "id": "164",
+      "type": "owl:Class"
+    },
+    {
+      "id": "128",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "83",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "113",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "107",
+      "type": "rdfs:Literal"
+    },
+    {
+      "id": "69",
+      "type": "owl:Class"
+    },
+    {
+      "id": "26",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "23",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "131",
+      "type": "owl:Class"
+    },
+    {
+      "id": "155",
+      "type": "owl:Class"
+    },
+    {
+      "id": "36",
+      "type": "owl:Class"
+    },
+    {
+      "id": "43",
+      "type": "owl:Class"
+    },
+    {
+      "id": "152",
+      "type": "owl:Class"
+    },
+    {
+      "id": "166",
+      "type": "owl:Thing"
+    }
+  ],
+  "classAttribute": [
+    {
+      "id": "0",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AutonomousCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AutonomousCar"
+      },
+      "pos": [
+        1108.95,
+        167.07
+      ]
+    },
+    {
+      "id": "29",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#DeepNeuralNetworkAI",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "DeepNeuralNetworkAI"
+      }
+    },
+    {
+      "id": "34",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#TrainingData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "TrainingData"
+      },
+      "pos": [
+        1026.29,
+        990.45
+      ]
+    },
+    {
+      "id": "37",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ExecutiveLuxuryCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ExecutiveLuxuryCar"
+      }
+    },
+    {
+      "id": "55",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_LuxuryPassengerCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_LuxuryPassengerCarSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "68",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_AISubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_AISubsystemSubsystem"
+      },
+      "pos": [
+        1289.77,
+        -782.43
+      ]
+    },
+    {
+      "id": "38",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#LuxuryPassengerCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "LuxuryPassengerCar"
+      },
+      "pos": [
+        404.57,
+        1112.66
+      ]
+    },
+    {
+      "id": "8",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_HighRangeElectricCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_HighRangeElectricCarSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "94",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#UrbanElectricTaxi",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "UrbanElectricTaxi"
+      }
+    },
+    {
+      "id": "96",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_HybridAutonomousTaxiSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_HybridAutonomousTaxiSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "40",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_BasicControlSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_BasicControlSystemSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "70",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_RuleBasedAISubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_RuleBasedAISubsystemSubsystem"
+      }
+    },
+    {
+      "id": "97",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_AutonomousTaxiSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_AutonomousTaxiSubsystemSubsystem"
+      },
+      "pos": [
+        1022.25,
+        -496.2
+      ]
+    },
+    {
+      "id": "66",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ScenarioBasedSimulatedData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ScenarioBasedSimulatedData"
+      }
+    },
+    {
+      "id": "27",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AutonomousTaxi",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AutonomousTaxi"
+      },
+      "pos": [
+        687.32,
+        1188.15
+      ]
+    },
+    {
+      "id": "102",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_TelemetryDataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_TelemetryDataSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "101",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#HybridAutonomousTaxi",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "HybridAutonomousTaxi"
+      }
+    },
+    {
+      "id": "81",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_TrainingDataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_TrainingDataSubsystemSubsystem"
+      },
+      "pos": [
+        962.27,
+        -974.93
+      ]
+    },
+    {
+      "id": "109",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_EnvironmentalDataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_EnvironmentalDataSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "78",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ElectricCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ElectricCar"
+      },
+      "pos": [
+        825.44,
+        925.05
+      ]
+    },
+    {
+      "id": "13",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_LidarSensorSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_LidarSensorSystemSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "16",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_CameraSensorSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_CameraSensorSystemSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "46",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_PassengerCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_PassengerCarSubsystemSubsystem"
+      },
+      "pos": [
+        789.06,
+        -517.24
+      ]
+    },
+    {
+      "id": "21",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#TelemetryData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "TelemetryData"
+      },
+      "pos": [
+        967.17,
+        1777
+      ]
+    },
+    {
+      "id": "50",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#EnvironmentalTelemetryData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "EnvironmentalTelemetryData"
+      }
+    },
+    {
+      "id": "52",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#PassengerCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "PassengerCar"
+      },
+      "pos": [
+        744.74,
+        787.04
+      ]
+    },
+    {
+      "id": "60",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SensorSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SensorSystem"
+      },
+      "pos": [
+        1032.25,
+        1285.82
+      ]
+    },
+    {
+      "id": "48",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#VehicularTelemetryData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "VehicularTelemetryData"
+      }
+    },
+    {
+      "id": "54",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#EconomyPassengerCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "EconomyPassengerCar"
+      }
+    },
+    {
+      "id": "35",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SimulatedTrainingData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SimulatedTrainingData"
+      },
+      "pos": [
+        1378.28,
+        1252.77
+      ]
+    },
+    {
+      "id": "41",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_ControlSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_ControlSystemSubsystemSubsystem"
+      },
+      "pos": [
+        1160.17,
+        -937.24
+      ]
+    },
+    {
+      "id": "159",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AirportShuttleElectricTaxi",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AirportShuttleElectricTaxi"
+      }
+    },
+    {
+      "id": "6",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#RuleBasedAI",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "RuleBasedAI"
+      }
+    },
+    {
+      "id": "18",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#EnvironmentalData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "EnvironmentalData"
+      }
+    },
+    {
+      "id": "130",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#BasicControlSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "BasicControlSystem"
+      }
+    },
+    {
+      "id": "64",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#VirtualSimulatedData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "VirtualSimulatedData"
+      }
+    },
+    {
+      "id": "71",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_MachineLearningAISubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_MachineLearningAISubsystemSubsystem"
+      }
+    },
+    {
+      "id": "4",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AI",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AI"
+      },
+      "pos": [
+        426.43,
+        1014.22
+      ]
+    },
+    {
+      "id": "77",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#LowRangeElectricCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "LowRangeElectricCar"
+      }
+    },
+    {
+      "id": "9",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_ElectricCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_ElectricCarSubsystemSubsystem"
+      },
+      "pos": [
+        714.49,
+        -693.81
+      ]
+    },
+    {
+      "id": "14",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_SensorSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_SensorSystemSubsystemSubsystem"
+      },
+      "pos": [
+        785.78,
+        -881.35
+      ]
+    },
+    {
+      "id": "19",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#Data",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "Data"
+      },
+      "pos": [
+        929.14,
+        1369.98
+      ]
+    },
+    {
+      "id": "59",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#CameraSensorSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "CameraSensorSystem"
+      }
+    },
+    {
+      "id": "45",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_EconomyPassengerCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_EconomyPassengerCarSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "103",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_DataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_DataSubsystemSubsystem"
+      },
+      "pos": [
+        1276.05,
+        -600.58
+      ]
+    },
+    {
+      "id": "140",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AdvancedControlSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AdvancedControlSystem"
+      },
+      "pos": [
+        -19.64,
+        1095.52
+      ]
+    },
+    {
+      "id": "147",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ReinforcementLearningAI",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ReinforcementLearningAI"
+      }
+    },
+    {
+      "id": "1",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SelfDrivingCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SelfDrivingCar"
+      },
+      "pos": [
+        1291.07,
+        587.95
+      ]
+    },
+    {
+      "id": "100",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_ElectricAutonomousTaxiSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_ElectricAutonomousTaxiSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "95",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ElectricAutonomousTaxi",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ElectricAutonomousTaxi"
+      },
+      "pos": [
+        498.45,
+        1580.64
+      ]
+    },
+    {
+      "id": "108",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_SimulatedTrainingDataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_SimulatedTrainingDataSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "11",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_LowRangeElectricCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_LowRangeElectricCarSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "72",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SportsLuxuryCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SportsLuxuryCar"
+      }
+    },
+    {
+      "id": "62",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#LidarSensorSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "LidarSensorSystem"
+      }
+    },
+    {
+      "id": "80",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_RealWorldTrainingDataSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_RealWorldTrainingDataSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "3",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#MachineLearningAI",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "MachineLearningAI"
+      },
+      "pos": [
+        76.86,
+        1229.36
+      ]
+    },
+    {
+      "id": "92",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#HighRangeElectricCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "HighRangeElectricCar"
+      }
+    },
+    {
+      "id": "164",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#AdaptiveCruiseControlSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "AdaptiveCruiseControlSystem"
+      }
+    },
+    {
+      "id": "128",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    },
+    {
+      "id": "83",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      },
+      "pos": [
+        1664.11,
+        659.15
+      ]
+    },
+    {
+      "id": "113",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    },
+    {
+      "id": "107",
+      "iri": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "label": "Literal",
+      "attributes": [
+        "datatype"
+      ]
+    },
+    {
+      "id": "69",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SelfDrivingCarSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SelfDrivingCarSubsystemSubsystem"
+      },
+      "pos": [
+        1128.52,
+        -290.94
+      ]
+    },
+    {
+      "id": "26",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    },
+    {
+      "id": "23",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      },
+      "pos": [
+        -596.41,
+        417.94
+      ]
+    },
+    {
+      "id": "131",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#ControlSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "ControlSystem"
+      },
+      "pos": [
+        293.94,
+        809.6
+      ]
+    },
+    {
+      "id": "155",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#SemiAutonomousCar",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "SemiAutonomousCar"
+      },
+      "pos": [
+        1426.54,
+        117.99
+      ]
+    },
+    {
+      "id": "36",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#RealWorldTrainingData",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "RealWorldTrainingData"
+      }
+    },
+    {
+      "id": "43",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#-_AdvancedControlSystemSubsystemSubsystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "-_AdvancedControlSystemSubsystemSubsystem"
+      }
+    },
+    {
+      "id": "152",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#LaneKeepingAssistSystem",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "LaneKeepingAssistSystem"
+      }
+    },
+    {
+      "id": "166",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    }
+  ],
+  "property": [
+    {
+      "id": "2",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "5",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "7",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "10",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "12",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "15",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "17",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "20",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "22",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "25",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "30",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "32",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "39",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "42",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "44",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "47",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "49",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "51",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "53",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "56",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "58",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "61",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "63",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "65",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "67",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "73",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "75",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "76",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "79",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "82",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "87",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "91",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "93",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "98",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "86",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "90",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "104",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "106",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "110",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "99",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "85",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "105",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "116",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "117",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "121",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "88",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "33",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "119",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "124",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "114",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "125",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "127",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "129",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "132",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "133",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "134",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "135",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "136",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "137",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "138",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "139",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "141",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "145",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "146",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "148",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "149",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "150",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "151",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "153",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "154",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "156",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "157",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "158",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "142",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "160",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "161",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "162",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "163",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "165",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "74",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "57",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "169",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "170",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "171",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "172",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "173",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "174",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "175",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "122",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "177",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "178",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "179",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "180",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "31",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "24",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "89",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "182",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "183",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "144",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "184",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "185",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "186",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "187",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "188",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "189",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "120",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "190",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "191",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "192",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "193",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "194",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "195",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "111",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "112",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "118",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "196",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "197",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "198",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "199",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "200",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "201",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "202",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "203",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "204",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "28",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "205",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "176",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "206",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "207",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "208",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "209",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "210",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "211",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "212",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "213",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "214",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "215",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "216",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "217",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "218",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "219",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "115",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "84",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "220",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "221",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "222",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "223",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "224",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "225",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "226",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "227",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "228",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "229",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "230",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "231",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "232",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "233",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "234",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "235",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "236",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "237",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "238",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "239",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "123",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "240",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "241",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "242",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "243",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "244",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "245",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "246",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "181",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "247",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "248",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "249",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "250",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "251",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "252",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "253",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "167",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "254",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "255",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "256",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "257",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "143",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "168",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "258",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "259",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "260",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "261",
+      "type": "owl:disjointWith"
+    }
+  ],
+  "propertyAttribute": [
+    {
+      "id": "2",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "3",
+      "range": "4",
+      "pos": [
+        251.65,
+        1121.79
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "6",
+      "range": "4"
+    },
+    {
+      "id": "7",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "8",
+      "range": "9"
+    },
+    {
+      "id": "10",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "11",
+      "range": "9"
+    },
+    {
+      "id": "12",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "13",
+      "range": "14"
+    },
+    {
+      "id": "15",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "16",
+      "range": "14"
+    },
+    {
+      "id": "17",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "18",
+      "range": "19"
+    },
+    {
+      "id": "20",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "21",
+      "range": "19",
+      "pos": [
+        948.15,
+        1573.49
+      ]
+    },
+    {
+      "id": "22",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasSafetySoftwareVersion",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasSafetySoftwareVersion"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "24"
+      ],
+      "pos": [
+        -437.01,
+        341.03
+      ]
+    },
+    {
+      "id": "25",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasEmergencyBeacon",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasEmergencyBeacon"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "26",
+      "range": "27",
+      "superproperty": [
+        "28"
+      ],
+      "inverse": "28"
+    },
+    {
+      "id": "30",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFrontPassenger",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFrontPassenger"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "31"
+      ],
+      "pos": [
+        -720.83,
+        262.65
+      ]
+    },
+    {
+      "id": "32",
+      "iri": "http://www.w3.org/2002/07/owl#topObjectProperty",
+      "baseIri": "http://www.w3.org/2002/07/owl",
+      "label": {
+        "IRI-based": "topObjectProperty"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "domain": "23",
+      "range": "23",
+      "subproperty": [
+        "33"
+      ],
+      "pos": [
+        -682.61,
+        266.16
+      ]
+    },
+    {
+      "id": "39",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "40",
+      "range": "41"
+    },
+    {
+      "id": "42",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "43",
+      "range": "41"
+    },
+    {
+      "id": "44",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "45",
+      "range": "46"
+    },
+    {
+      "id": "47",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "48",
+      "range": "21"
+    },
+    {
+      "id": "49",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "50",
+      "range": "21"
+    },
+    {
+      "id": "51",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "38",
+      "range": "52",
+      "pos": [
+        574.66,
+        949.85
+      ]
+    },
+    {
+      "id": "53",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "54",
+      "range": "52"
+    },
+    {
+      "id": "56",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasMedicalSupplies",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasMedicalSupplies"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "57"
+      ],
+      "pos": [
+        -776.99,
+        489.11
+      ]
+    },
+    {
+      "id": "58",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "59",
+      "range": "60"
+    },
+    {
+      "id": "61",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "62",
+      "range": "60"
+    },
+    {
+      "id": "63",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "64",
+      "range": "35"
+    },
+    {
+      "id": "65",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "66",
+      "range": "35"
+    },
+    {
+      "id": "67",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFlashingLights",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFlashingLights"
+      },
+      "attributes": [
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "28"
+      ],
+      "pos": [
+        -756.52,
+        302.26
+      ]
+    },
+    {
+      "id": "73",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasChargingConnectorType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasChargingConnectorType"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "74"
+      ],
+      "pos": [
+        -526.13,
+        584.9
+      ]
+    },
+    {
+      "id": "75",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFrontCamera",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFrontCamera"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "33"
+      ],
+      "pos": [
+        -660.82,
+        598.32
+      ]
+    },
+    {
+      "id": "76",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "77",
+      "range": "78"
+    },
+    {
+      "id": "79",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "80",
+      "range": "81"
+    },
+    {
+      "id": "82",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasVehicleType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasVehicleType"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "84",
+        "85",
+        "86"
+      ],
+      "pos": [
+        1485.63,
+        638.76
+      ]
+    },
+    {
+      "id": "87",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasTestingPurpose",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasTestingPurpose"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "88",
+        "89",
+        "90"
+      ],
+      "pos": [
+        1510.15,
+        674.6
+      ]
+    },
+    {
+      "id": "91",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "92",
+      "range": "78"
+    },
+    {
+      "id": "93",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "55",
+      "range": "46"
+    },
+    {
+      "id": "98",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasScheduledRoute",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasScheduledRoute"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "99"
+      ],
+      "inverse": "111",
+      "pos": [
+        -562.82,
+        584.82
+      ]
+    },
+    {
+      "id": "86",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasCarModel",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasCarModel"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "82"
+      ],
+      "pos": [
+        -755.18,
+        521.37
+      ]
+    },
+    {
+      "id": "90",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasSecurityTestingPurpose",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasSecurityTestingPurpose"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "87"
+      ],
+      "pos": [
+        -747.38,
+        339.38
+      ]
+    },
+    {
+      "id": "104",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForParcelDelivery",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForParcelDelivery"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "105"
+      ],
+      "pos": [
+        -679.41,
+        567.15
+      ]
+    },
+    {
+      "id": "106",
+      "iri": "http://www.w3.org/2002/07/owl#topDataProperty",
+      "baseIri": "http://www.w3.org/2002/07/owl",
+      "label": {
+        "IRI-based": "topDataProperty"
+      },
+      "attributes": [
+        "datatype",
+        "external"
+      ],
+      "domain": "23",
+      "range": "107"
+    },
+    {
+      "id": "110",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFirstAidKit",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFirstAidKit"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "57"
+      ],
+      "pos": [
+        -722.19,
+        533.34
+      ]
+    },
+    {
+      "id": "99",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasDeliveryRoute",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasDeliveryRoute"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "111",
+        "112",
+        "98"
+      ],
+      "pos": [
+        1494.23,
+        576.05
+      ]
+    },
+    {
+      "id": "85",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasVehicleCategory",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasVehicleCategory"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "82"
+      ],
+      "pos": [
+        -624.79,
+        587.86
+      ]
+    },
+    {
+      "id": "105",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForDelivery:",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForDelivery:"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "0",
+      "range": "113",
+      "subproperty": [
+        "114",
+        "115",
+        "104"
+      ]
+    },
+    {
+      "id": "116",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasRearCamera",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasRearCamera"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "33"
+      ],
+      "pos": [
+        -632.12,
+        257.72
+      ]
+    },
+    {
+      "id": "117",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForTesting",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForTesting"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "118",
+        "119",
+        "120"
+      ],
+      "pos": [
+        1474.48,
+        691.33
+      ]
+    },
+    {
+      "id": "121",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasAutomaker",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasAutomaker"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "122"
+      ],
+      "pos": [
+        -428.46,
+        459.92
+      ]
+    },
+    {
+      "id": "88",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFunctionalTestingPurpose",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFunctionalTestingPurpose"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "87"
+      ],
+      "pos": [
+        -717.26,
+        570.16
+      ]
+    },
+    {
+      "id": "33",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isEquippedWithCamera",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isEquippedWithCamera"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "123",
+        "75",
+        "116"
+      ],
+      "superproperty": [
+        "32"
+      ],
+      "pos": [
+        1515.25,
+        611.84
+      ]
+    },
+    {
+      "id": "119",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForSafetyTesting",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForSafetyTesting"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "117"
+      ],
+      "pos": [
+        -443.08,
+        499.24
+      ]
+    },
+    {
+      "id": "124",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasDefibrillator",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasDefibrillator"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "57"
+      ],
+      "pos": [
+        -556.28,
+        259.88
+      ]
+    },
+    {
+      "id": "114",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForFoodDelivery",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForFoodDelivery"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "105"
+      ],
+      "pos": [
+        -759.73,
+        391.82
+      ]
+    },
+    {
+      "id": "125",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasCompnent",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasCompnent"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "131",
+      "pos": [
+        -160.39,
+        609.74
+      ]
+    },
+    {
+      "id": "127",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasCargoCapacity",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasCargoCapacity"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "52",
+      "range": "128"
+    },
+    {
+      "id": "129",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "130",
+      "range": "131"
+    },
+    {
+      "id": "132",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "14",
+      "range": "69",
+      "pos": [
+        957.15,
+        -586.14
+      ]
+    },
+    {
+      "id": "133",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "81",
+      "range": "69",
+      "pos": [
+        1045.39,
+        -632.93
+      ]
+    },
+    {
+      "id": "134",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "41",
+      "range": "69",
+      "pos": [
+        1144.34,
+        -614.09
+      ]
+    },
+    {
+      "id": "135",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasDriver",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasDriver"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "128",
+      "range": "52",
+      "superproperty": [
+        "31"
+      ],
+      "inverse": "31"
+    },
+    {
+      "id": "136",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "103",
+      "range": "69",
+      "pos": [
+        1202.28,
+        -445.76
+      ]
+    },
+    {
+      "id": "137",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "46",
+      "range": "69",
+      "pos": [
+        958.79,
+        -404.09
+      ]
+    },
+    {
+      "id": "138",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasOEM",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasOEM"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "122"
+      ],
+      "pos": [
+        -752.88,
+        466.46
+      ]
+    },
+    {
+      "id": "139",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "140",
+      "range": "131",
+      "pos": [
+        137.15,
+        952.56
+      ]
+    },
+    {
+      "id": "141",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasProductionDate",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasProductionDate"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "142",
+        "143",
+        "144"
+      ],
+      "pos": [
+        1514.01,
+        528.65
+      ]
+    },
+    {
+      "id": "145",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasNavigationSoftwareVersion",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasNavigationSoftwareVersion"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "24"
+      ],
+      "pos": [
+        -784.33,
+        443.45
+      ]
+    },
+    {
+      "id": "146",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "147",
+      "range": "3"
+    },
+    {
+      "id": "148",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "69",
+      "pos": [
+        1209.14,
+        -536.68
+      ]
+    },
+    {
+      "id": "149",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "69",
+      "pos": [
+        921.5,
+        -492.38
+      ]
+    },
+    {
+      "id": "150",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "69",
+      "pos": [
+        1075.38,
+        -393.57
+      ]
+    },
+    {
+      "id": "151",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "152",
+      "range": "140"
+    },
+    {
+      "id": "153",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "0",
+      "range": "1",
+      "pos": [
+        1200.01,
+        377.51
+      ]
+    },
+    {
+      "id": "154",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "155",
+      "range": "1",
+      "pos": [
+        1358.8,
+        352.97
+      ]
+    },
+    {
+      "id": "156",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "69",
+      "range": "1",
+      "pos": [
+        1209.79,
+        148.5
+      ]
+    },
+    {
+      "id": "157",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "94",
+      "range": "95"
+    },
+    {
+      "id": "158",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "159",
+      "range": "95"
+    },
+    {
+      "id": "142",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFinalAssemblyDate",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFinalAssemblyDate"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "141"
+      ],
+      "pos": [
+        -715.34,
+        299.98
+      ]
+    },
+    {
+      "id": "160",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "29",
+      "range": "3"
+    },
+    {
+      "id": "161",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "102",
+      "range": "103"
+    },
+    {
+      "id": "162",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "109",
+      "range": "103"
+    },
+    {
+      "id": "163",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "164",
+      "range": "140"
+    },
+    {
+      "id": "165",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "60",
+      "range": "27",
+      "pos": [
+        859.79,
+        1236.98
+      ]
+    },
+    {
+      "id": "74",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFuelType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFuelType"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "78",
+      "range": "166",
+      "subproperty": [
+        "73",
+        "167",
+        "168"
+      ],
+      "inverse": "167"
+    },
+    {
+      "id": "57",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasMedicalEquipment",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasMedicalEquipment"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "27",
+      "range": "26",
+      "subproperty": [
+        "56",
+        "124",
+        "110"
+      ]
+    },
+    {
+      "id": "169",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "52",
+      "range": "27",
+      "pos": [
+        716.03,
+        987.59
+      ]
+    },
+    {
+      "id": "170",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "27",
+      "pos": [
+        756.38,
+        1056.6
+      ]
+    },
+    {
+      "id": "171",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "46",
+      "range": "14",
+      "pos": [
+        787.42,
+        -699.29
+      ]
+    },
+    {
+      "id": "172",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "81",
+      "pos": [
+        838.38,
+        -834.37
+      ]
+    },
+    {
+      "id": "173",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "81",
+      "range": "14",
+      "pos": [
+        874.03,
+        -928.14
+      ]
+    },
+    {
+      "id": "174",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "81",
+      "range": "46",
+      "pos": [
+        875.66,
+        -746.08
+      ]
+    },
+    {
+      "id": "175",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "81",
+      "range": "103",
+      "pos": [
+        1119.16,
+        -787.75
+      ]
+    },
+    {
+      "id": "122",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasManufacturer",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasManufacturer"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "176",
+        "121",
+        "138"
+      ],
+      "pos": [
+        1491.66,
+        726.17
+      ]
+    },
+    {
+      "id": "177",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "103",
+      "range": "14",
+      "pos": [
+        1030.92,
+        -740.96
+      ]
+    },
+    {
+      "id": "178",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "14",
+      "pos": [
+        750.14,
+        -787.58
+      ]
+    },
+    {
+      "id": "179",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "46",
+      "pos": [
+        751.78,
+        -605.53
+      ]
+    },
+    {
+      "id": "180",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasControlSoftwareVersion",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasControlSoftwareVersion"
+      },
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "24"
+      ],
+      "pos": [
+        -422.29,
+        418.62
+      ]
+    },
+    {
+      "id": "31",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasPassenger",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasPassenger"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "52",
+      "range": "128",
+      "subproperty": [
+        "135",
+        "30",
+        "181"
+      ],
+      "inverse": "135"
+    },
+    {
+      "id": "24",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasSoftwareVersion:",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasSoftwareVersion:"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "1",
+      "range": "83",
+      "subproperty": [
+        "180",
+        "22",
+        "145"
+      ],
+      "pos": [
+        1533.16,
+        561.61
+      ]
+    },
+    {
+      "id": "89",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasUsabilityTestingPurpose",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasUsabilityTestingPurpose"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "87"
+      ],
+      "pos": [
+        -505.77,
+        263.56
+      ]
+    },
+    {
+      "id": "182",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "103",
+      "pos": [
+        995.27,
+        -647.2
+      ]
+    },
+    {
+      "id": "183",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "81",
+      "range": "41",
+      "pos": [
+        1061.22,
+        -956.08
+      ]
+    },
+    {
+      "id": "144",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasManufacturingDate",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasManufacturingDate"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "141"
+      ],
+      "pos": [
+        -455.39,
+        310.39
+      ]
+    },
+    {
+      "id": "184",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "103",
+      "range": "46",
+      "pos": [
+        1032.56,
+        -558.91
+      ]
+    },
+    {
+      "id": "185",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "41",
+      "pos": [
+        937.33,
+        -815.53
+      ]
+    },
+    {
+      "id": "186",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "103",
+      "range": "41",
+      "pos": [
+        1218.11,
+        -768.91
+      ]
+    },
+    {
+      "id": "187",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "14",
+      "range": "41",
+      "pos": [
+        972.98,
+        -909.29
+      ]
+    },
+    {
+      "id": "188",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "46",
+      "range": "41",
+      "pos": [
+        974.61,
+        -727.24
+      ]
+    },
+    {
+      "id": "189",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "46",
+      "pos": [
+        905.66,
+        -506.72
+      ]
+    },
+    {
+      "id": "120",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForSoftwareTesting",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForSoftwareTesting"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "117"
+      ],
+      "pos": [
+        -475.27,
+        280.05
+      ]
+    },
+    {
+      "id": "190",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "81",
+      "pos": [
+        992.26,
+        -735.57
+      ]
+    },
+    {
+      "id": "191",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "14",
+      "pos": [
+        904.02,
+        -688.78
+      ]
+    },
+    {
+      "id": "192",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasSiren",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasSiren"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "28"
+      ],
+      "pos": [
+        -618.47,
+        223.63
+      ]
+    },
+    {
+      "id": "193",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "4",
+      "pos": [
+        726.36,
+        1002.33
+      ]
+    },
+    {
+      "id": "194",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "131",
+      "pos": [
+        559.69,
+        867.32
+      ]
+    },
+    {
+      "id": "195",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "131",
+      "range": "27",
+      "pos": [
+        490.63,
+        998.87
+      ]
+    },
+    {
+      "id": "111",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasDynamicRoute",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasDynamicRoute"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "99"
+      ],
+      "inverse": "98"
+    },
+    {
+      "id": "112",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasOptimalRoute",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasOptimalRoute"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "99"
+      ],
+      "pos": [
+        -495.39,
+        560.69
+      ]
+    },
+    {
+      "id": "118",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForPerformanceTesting",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForPerformanceTesting"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "117"
+      ],
+      "pos": [
+        -465.99,
+        533.91
+      ]
+    },
+    {
+      "id": "196",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "4",
+      "range": "27",
+      "pos": [
+        556.87,
+        1101.18
+      ]
+    },
+    {
+      "id": "197",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "19",
+      "pos": [
+        977.72,
+        1180.22
+      ]
+    },
+    {
+      "id": "198",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "52",
+      "range": "4",
+      "pos": [
+        585.59,
+        900.63
+      ]
+    },
+    {
+      "id": "199",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "4",
+      "pos": [
+        625.93,
+        969.63
+      ]
+    },
+    {
+      "id": "200",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "27",
+      "range": "19",
+      "pos": [
+        808.23,
+        1279.07
+      ]
+    },
+    {
+      "id": "201",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "1",
+      "pos": [
+        1158.68,
+        789.2
+      ]
+    },
+    {
+      "id": "202",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "52",
+      "range": "19",
+      "pos": [
+        836.94,
+        1078.51
+      ]
+    },
+    {
+      "id": "203",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "19",
+      "pos": [
+        877.29,
+        1147.51
+      ]
+    },
+    {
+      "id": "204",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "1",
+      "range": "52",
+      "pos": [
+        1017.9,
+        687.49
+      ]
+    },
+    {
+      "id": "28",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasEmergencyLight",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasEmergencyLight"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "27",
+      "range": "26",
+      "subproperty": [
+        "192",
+        "67",
+        "25"
+      ],
+      "inverse": "25"
+    },
+    {
+      "id": "205",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "1",
+      "pos": [
+        1058.25,
+        756.5
+      ]
+    },
+    {
+      "id": "176",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasBrand",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasBrand"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "122"
+      ],
+      "pos": [
+        -425.52,
+        378.06
+      ]
+    },
+    {
+      "id": "206",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "1",
+      "range": "27",
+      "pos": [
+        989.19,
+        888.05
+      ]
+    },
+    {
+      "id": "207",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "52",
+      "pos": [
+        885.52,
+        888.74
+      ]
+    },
+    {
+      "id": "208",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "60",
+      "range": "52",
+      "pos": [
+        888.5,
+        1036.43
+      ]
+    },
+    {
+      "id": "209",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "50",
+      "range": "48"
+    },
+    {
+      "id": "210",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "60",
+      "range": "34",
+      "pos": [
+        1029.27,
+        1138.13
+      ]
+    },
+    {
+      "id": "211",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "52",
+      "pos": [
+        785.09,
+        856.04
+      ]
+    },
+    {
+      "id": "212",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "27",
+      "pos": [
+        856.81,
+        1089.3
+      ]
+    },
+    {
+      "id": "213",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "34",
+      "pos": [
+        925.87,
+        957.75
+      ]
+    },
+    {
+      "id": "214",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "78",
+      "range": "60",
+      "pos": [
+        928.85,
+        1105.43
+      ]
+    },
+    {
+      "id": "215",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "140",
+      "range": "130"
+    },
+    {
+      "id": "216",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "38",
+      "range": "54"
+    },
+    {
+      "id": "217",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "95",
+      "range": "101"
+    },
+    {
+      "id": "218",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "13",
+      "range": "16"
+    },
+    {
+      "id": "219",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "152",
+      "range": "164"
+    },
+    {
+      "id": "115",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#isUsedForCargoDelivery",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "isUsedForCargoDelivery"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "105"
+      ],
+      "pos": [
+        -579.69,
+        228.9
+      ]
+    },
+    {
+      "id": "84",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasDriveType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasDriveType"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "82"
+      ],
+      "pos": [
+        -781.84,
+        354.89
+      ]
+    },
+    {
+      "id": "220",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "77",
+      "range": "92"
+    },
+    {
+      "id": "221",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "70",
+      "range": "71"
+    },
+    {
+      "id": "222",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "155",
+      "range": "69",
+      "pos": [
+        1277.53,
+        -86.47
+      ]
+    },
+    {
+      "id": "223",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "0",
+      "range": "69",
+      "pos": [
+        1118.74,
+        -61.93
+      ]
+    },
+    {
+      "id": "224",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "18",
+      "range": "21"
+    },
+    {
+      "id": "225",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "40",
+      "range": "43"
+    },
+    {
+      "id": "226",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "94",
+      "range": "159"
+    },
+    {
+      "id": "227",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "35",
+      "range": "36"
+    },
+    {
+      "id": "228",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "155",
+      "range": "0",
+      "pos": [
+        1267.75,
+        142.53
+      ]
+    },
+    {
+      "id": "229",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "59",
+      "range": "62"
+    },
+    {
+      "id": "230",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "55",
+      "range": "45"
+    },
+    {
+      "id": "231",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "6",
+      "range": "3"
+    },
+    {
+      "id": "232",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "66",
+      "range": "64"
+    },
+    {
+      "id": "233",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "34",
+      "range": "131",
+      "pos": [
+        660.12,
+        900.02
+      ]
+    },
+    {
+      "id": "234",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "52",
+      "range": "131",
+      "pos": [
+        519.34,
+        798.32
+      ]
+    },
+    {
+      "id": "235",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "80",
+      "range": "108"
+    },
+    {
+      "id": "236",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "102",
+      "range": "109"
+    },
+    {
+      "id": "237",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "95",
+      "range": "27",
+      "pos": [
+        592.89,
+        1384.39
+      ]
+    },
+    {
+      "id": "238",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "100",
+      "range": "97"
+    },
+    {
+      "id": "239",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "108",
+      "range": "81"
+    },
+    {
+      "id": "123",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#has360DegreeCamera",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "has360DegreeCamera"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "33"
+      ],
+      "pos": [
+        -791.51,
+        404.85
+      ]
+    },
+    {
+      "id": "240",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "101",
+      "range": "27"
+    },
+    {
+      "id": "241",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "37",
+      "range": "38"
+    },
+    {
+      "id": "242",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "96",
+      "range": "97"
+    },
+    {
+      "id": "243",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "72",
+      "range": "38"
+    },
+    {
+      "id": "244",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "103",
+      "pos": [
+        1282.91,
+        -691.5
+      ]
+    },
+    {
+      "id": "245",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "68",
+      "pos": [
+        1002.13,
+        -738.12
+      ]
+    },
+    {
+      "id": "246",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "46",
+      "pos": [
+        1039.42,
+        -649.83
+      ]
+    },
+    {
+      "id": "181",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasRearPassenger",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasRearPassenger"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "31"
+      ],
+      "pos": [
+        -592.28,
+        605.83
+      ]
+    },
+    {
+      "id": "247",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "14",
+      "pos": [
+        1037.78,
+        -831.89
+      ]
+    },
+    {
+      "id": "248",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "81",
+      "pos": [
+        1126.02,
+        -878.68
+      ]
+    },
+    {
+      "id": "249",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "41",
+      "pos": [
+        1091.21,
+        -716.72
+      ]
+    },
+    {
+      "id": "250",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "97",
+      "range": "103",
+      "pos": [
+        1149.15,
+        -548.39
+      ]
+    },
+    {
+      "id": "251",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "9",
+      "range": "97",
+      "pos": [
+        868.37,
+        -595.01
+      ]
+    },
+    {
+      "id": "252",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "97",
+      "pos": [
+        1156.01,
+        -639.32
+      ]
+    },
+    {
+      "id": "253",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "68",
+      "range": "41",
+      "pos": [
+        1224.97,
+        -859.83
+      ]
+    },
+    {
+      "id": "167",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasBatteryType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasBatteryType"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "166",
+      "range": "78",
+      "superproperty": [
+        "74"
+      ],
+      "inverse": "74"
+    },
+    {
+      "id": "254",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "36",
+      "range": "34"
+    },
+    {
+      "id": "255",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "35",
+      "range": "34",
+      "pos": [
+        1202.29,
+        1121.61
+      ]
+    },
+    {
+      "id": "256",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "71",
+      "range": "68"
+    },
+    {
+      "id": "257",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "70",
+      "range": "68"
+    },
+    {
+      "id": "143",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasAssemblyDate",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasAssemblyDate"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "141"
+      ],
+      "pos": [
+        -664.8,
+        232.49
+      ]
+    },
+    {
+      "id": "168",
+      "iri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7#hasFuelCellType",
+      "baseIri": "http://www.semanticweb.org/vasi/ontologies/2024/0/untitled-ontology-7",
+      "label": {
+        "IRI-based": "hasFuelCellType"
+      },
+      "attributes": [
+        "object",
+        "functional"
+      ],
+      "domain": "23",
+      "range": "23",
+      "superproperty": [
+        "74"
+      ],
+      "pos": [
+        -533.14,
+        234.36
+      ]
+    },
+    {
+      "id": "258",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "100",
+      "range": "96"
+    },
+    {
+      "id": "259",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "29",
+      "range": "147"
+    },
+    {
+      "id": "260",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "8",
+      "range": "11"
+    },
+    {
+      "id": "261",
+      "label": "Disjoint With",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "37",
+      "range": "72"
+    }
+  ]
+}
